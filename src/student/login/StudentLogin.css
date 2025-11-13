@@ -1,0 +1,87 @@
+/* Page background */
+body {
+  margin: 0;
+  font-family: "Poppins", sans-serif;
+  background-color: #f2f4f8;
+}
+
+/* Center everything */
+.login-wrapper {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+/* Card container */
+.login-card {
+  background-color: #ffffff;
+  padding: 40px 35px;
+  border-radius: 10px;
+  width: 350px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+  text-align: center;
+}
+
+/* Headings */
+h2 {
+  margin-bottom: 8px;
+  color: #333;
+  font-weight: 600;
+}
+
+.subtitle {
+  margin-bottom: 25px;
+  color: #777;
+  font-size: 0.9rem;
+}
+
+/* Form fields */
+.form-group {
+  text-align: left;
+  margin-bottom: 20px;
+}
+
+.form-group label {
+  display: block;
+  font-size: 0.9rem;
+  color: #555;
+  margin-bottom: 6px;
+}
+
+.form-group input {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 0.95rem;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.form-group input:focus {
+  border-color: #007bff;
+  box-shadow: 0 0 0 3px rgba(0, 123, 255, 0.15);
+  outline: none;
+}
+
+
+
+
+
+.btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* Register text */
+.register-text {
+  margin-top: 20px;
+  font-size: 0.9rem;
+  color: #555;
+}
+
+
+
+.register-text a:hover {
+  text-decoration: underline;
+}
